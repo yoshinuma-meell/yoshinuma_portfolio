@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>ECサイト風サンプル</title>
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <style>
+  </style>
+</head>
+<body>
+  <header class="header">
+    <h1>My Shop</h1>
+    <nav class="nav">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Products</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  
+  <!--  スライダー -->
+  <div class="campaign-slider">
+    <div class="campaign-slides" id="campaignSlides">
+      <div class="campaign-slide">
+        <img src="https://o.imgz.jp/web-front-promotion-images/sale/presale/202506/pc-title.svg" alt="キャンペーン1">
+      </div>
+      <div class="campaign-slide">
+        <img src="https://aem.zozo.jp/adobe/dynamicmedia/deliver/dm-aid--7b8cc897-1299-4ffa-a72b-a665f25aa661/image.png" alt="キャンペーン2">
+      </div>
+      <div class="campaign-slide">
+        <img src="https://cdn-cms.beams.co.jp/cdn/cms/feature/2496/top_O1hsko.jpg" alt="キャンペーン3">
+      </div>
+    </div>
+    <div class="campaign-nav">
+      <button onclick="prevCampaign()">◀</button>
+      <button onclick="nextCampaign()">▶</button>
+    </div>
+  </div>
+  <!-- スライダー -->
+
+  <div class="products">
+    <div class="product">
+      <img src="https://c.imgz.jp/639/74369639/74369639b_234_d_500.jpg" alt="商品1">
+      <h2>商品1</h2>
+      <p>¥20,000</p>
+    </div>
+    <div class="product">
+      <img src="https://c.imgz.jp/082/86351082/86351082b_8_d_500.jpg" alt="商品2">
+      <h2>商品2</h2>
+      <p>¥50,000</p>
+    </div>
+    <div class="product">
+      <img src="https://c.imgz.jp/274/77949274/77949274b_33_d_500.jpg" alt="商品3">
+      <h2>商品3</h2>
+      <p>¥30,000</p>
+    </div>
+    <div class="product">
+      <img src="https://c.imgz.jp/113/72157113/72157113b_10011_d_500.jpg" alt="商品4">
+      <h2>商品4</h2>
+      <p>¥10,000</p>
+    </div>
+    <div class="product">
+      <img src="https://o.imgz.jp/619/59063619/59063619_14072_d.jpg" alt="商品5">
+      <h2>商品5</h2>
+      <p>¥20,000</p>
+    </div>
+    <div class="product">
+      <img src="https://c.imgz.jp/771/87361771/87361771b_39_d_500.jpg" alt="商品6">
+      <h2>商品6</h2>
+      <p>¥3,500</p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2025 My Shop</p>
+  </footer>
+  
+  <script>
+  </script>
+</body>
+</html>
